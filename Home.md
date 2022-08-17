@@ -1,5 +1,5 @@
 # Welcome to the FootballManagerPythonEdition wiki!
 
-Here you find [page 1]()
-[GitHub Pages](https://pages.github.com/)
+Here you find [page 1](https://github.com/TimFromGermany/FootballManagerPythonEdition/wiki/Page1)
+
 
